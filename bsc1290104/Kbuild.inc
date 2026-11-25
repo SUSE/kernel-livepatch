@@ -1,0 +1,10 @@
+CFLAGS_bsc1290104_net_ipv4_inet_connection_sock.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104/bsc1290104_net_ipv4_inet_connection_sock.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104_net_ipv4_inet_hashtables.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104/bsc1290104_net_ipv4_inet_hashtables.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104_net_ipv4_syncookies.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104/bsc1290104_net_ipv4_syncookies.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104_net_ipv4_tcp_input.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104/bsc1290104_net_ipv4_tcp_input.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104_net_ipv6_inet6_hashtables.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
+CFLAGS_bsc1290104/bsc1290104_net6_ipv6_inet_hashtables.o += -Werror -Wno-error=missing-prototypes -Wno-error=unused-variable
