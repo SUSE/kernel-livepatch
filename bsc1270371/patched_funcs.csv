@@ -1,0 +1,1 @@
+rfcomm rfcomm_connect_ind klpp_rfcomm_connect_ind IS_ENABLED(CONFIG_BT_RFCOMM)
