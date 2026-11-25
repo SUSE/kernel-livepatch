@@ -1,0 +1,12 @@
+vmlinux remove_waiter klpp_remove_waiter
+vmlinux ww_mutex_lock klpp_ww_mutex_lock
+vmlinux ww_mutex_lock_interruptible klpp_ww_mutex_lock_interruptible
+vmlinux rt_read_lock klpp_rt_read_lock
+vmlinux rt_write_lock klpp_rt_write_lock
+vmlinux __rwbase_read_lock klpp___rwbase_read_lock
+vmlinux down_read klpp_down_read
+vmlinux down_read_interruptible klpp_down_read_interruptible
+vmlinux down_read_killable klpp_down_read_killable
+vmlinux down_write klpp_down_write
+vmlinux down_write_killable klpp_down_write_killable
+vmlinux rwbase_write_lock klpp_rwbase_write_lock
