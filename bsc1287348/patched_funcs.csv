@@ -1,0 +1,1 @@
+industrialio iio_trig_release klpp_iio_trig_release IS_ENABLED(CONFIG_IIO)
